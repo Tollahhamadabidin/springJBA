@@ -21,6 +21,7 @@ public class Category {
     @Column(nullable = false, unique = true, length = 50)
     private String name;
     private String description;
+    @Column(nullable = false)
     private String icon;
     @Column(nullable = false)
     private Boolean isDelete;

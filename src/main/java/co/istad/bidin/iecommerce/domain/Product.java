@@ -38,10 +38,8 @@ public class Product {
     private Boolean isAvailable;
     @Column (nullable = false)
     private Boolean isDelete;
-
     @ManyToOne
-    private  Category category;
-
+    private Category category;
     @OneToMany(mappedBy = "product")
     private List<OrderLine> orderLines;
 }
